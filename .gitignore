@@ -1,0 +1,25 @@
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+build/
+.output/
+
+# MediaPipe / OpenCV
+*.mp4
+*.avi
